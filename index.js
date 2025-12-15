@@ -22,7 +22,7 @@ deleteBtn.addEventListener('click', function() {
 });
 
 harm.addEventListener('click', function() {
-    harm.style.color = 'white';
+   // harm.style.color = 'white';
     main.style.display = 'block';
     harm.style.display = 'none';
     deleteBtn.style.display = 'none';
